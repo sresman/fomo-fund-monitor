@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "captured_at": "2026-12-08T16:05:33.682958+00:00",
+    "duration_seconds": "2451",
+    "entity_key": "atreides",
+    "event_type": "youtube_medium",
+    "identifier": "fdZFcKp4fpA",
+    "published": "2026-12-08T14:33:50+00:00",
+    "source": "Morgan Stanley",
+    "title": "Break the Playbook with Gavin Baker",
+    "url": "https://www.youtube.com/watch?v=fdZFcKp4fpA"
+  }
+]
